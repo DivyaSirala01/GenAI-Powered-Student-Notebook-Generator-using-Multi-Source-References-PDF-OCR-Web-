@@ -1,0 +1,20 @@
+course: Science (Class 5)
+chapters:
+  - id: ch_natural_resources
+    title: Natural Resources
+    sections:
+      - id: s1
+        title: What Are Natural Resources?
+        learning_objectives:
+          - Understand the meaning of natural resources.
+          - Identify different examples from nature that support life.
+      - id: s2
+        title: Types-Renewable vs Non-Renewable
+        learning_objectives:
+          - Differentiate between renewable and non-renewable resources.
+          - Give examples of each type.
+      - id: s3
+        title: Conservation & Wise Use
+        learning_objectives:
+          - Learn simple steps to conserve natural resources.
+          - Explain why conservation is important.
