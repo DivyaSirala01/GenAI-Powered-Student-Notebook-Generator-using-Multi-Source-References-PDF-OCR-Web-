@@ -1,0 +1,29 @@
+# Core
+langchain>=0.2.0
+langchain-community>=0.0.203
+transformers>=4.41.0
+huggingface-hub>=0.16.4
+torch>=2.0.0
+faiss-cpu>=1.7.4
+sentence-transformers==2.7.0
+
+# Data ingestion
+pypdf>=3.9.0
+pdf2image>=1.17.0
+pytesseract>=0.3.10
+trafilatura>=1.7.0
+
+# Utilities
+python-dotenv>=1.0.1
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+pandas>=2.2.2
+numpy>=1.26.4
+pyarrow==17.0.0
+fastparquet==2024.5.0
+
+# Optional for images
+Pillow>=10.0.0
+
+# For notebooks / dev
+jupyter>=1.0.0
