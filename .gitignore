@@ -1,0 +1,7 @@
+.cache
+.index
+.venv
+.vscode
+student_book
+.DS_Store
+__pycache__
