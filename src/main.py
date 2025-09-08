@@ -15,6 +15,8 @@ import clean
 import chunk # type: ignore
 import embed
 import retrieval
+import generation
+import notebook
 
 def main():
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
@@ -33,6 +35,12 @@ def main():
 
     print("\n=== Step 5: Aligning syllabus with chunks ===")
     retrieval.align_syllabus_with_chunks()    
+
+    print("\n=== Step 6: LLM generation ===")
+    generation.generation()
+
+    print("\n=== Step 7: Save the final notebook ===")
+    notebook.save_to_text()
 
     print("\nPipeline completed successfully!")
 

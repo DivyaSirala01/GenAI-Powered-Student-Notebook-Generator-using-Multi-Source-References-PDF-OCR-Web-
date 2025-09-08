@@ -1,6 +1,7 @@
 # Core
 langchain>=0.2.0
-langchain-community>=0.0.203
+langchain-community>=0.2.11
+langchain-openai==0.1.24
 transformers>=4.41.0
 huggingface-hub>=0.16.4
 torch>=2.0.0

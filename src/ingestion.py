@@ -38,7 +38,7 @@ def load_pdfs(pdf_dir : Path):
     return docs
 
 
-
+#OCR detected files
 def load_scans(scan_dir : Path):
     docs = []
     for scan in scan_dir.glob("*.pdf"):
